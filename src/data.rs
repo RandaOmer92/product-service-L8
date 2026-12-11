@@ -5,73 +5,73 @@ pub fn fetch_products(_settings: &Settings) -> Vec<Product> {
     vec![
         Product {
             id: 1,
-            name: "Contoso Catnip's Friend".to_string(),
-            price: 9.99,
-            description: "Watch your feline friend embark on a fishing adventure with Contoso Catnip's Friend toy. Packed with irresistible catnip and dangling fish lure.".to_string(),
-            image: "/catnip.jpg".to_string()
+            name: "Northlight 14\" Ultrabook Laptop".to_string(),
+            price: 1099.99,
+            description: "Lightweight 14-inch laptop with 16 GB RAM, 512 GB SSD and all-day battery life for school, work and streaming.".to_string(),
+            image: "/images/laptop.png".to_string()
         },
         Product {
             id: 2,
-            name: "Salty Sailor's Squeaky Squid".to_string(),
-            price: 6.99,
-            description: "Let your dog set sail with the Salty Sailor's Squeaky Squid. This interactive toy provides hours of fun, featuring multiple squeakers and crinkle tentacles.".to_string(),
-            image: "/squid.jpg".to_string()
+            name: "ClearView 27\" 4K Monitor".to_string(),
+            price: 429.99,
+            description: "27-inch 4K IPS monitor with sharp, accurate colour and USB-C, so one cable charges your laptop and drives the display.".to_string(),
+            image: "/images/monitor.png".to_string()
         },
         Product {
             id: 3,
-            name: "Mermaid's Mice Trio".to_string(),
-            price: 12.99,
-            description: "Entertain your kitty with the Mermaid's Mice Trio. These adorable plush mice are dressed as mermaids and filled with catnip to captivate their curiosity.".to_string(),
-            image: "/mermaid.jpg".to_string()
+            name: "Lumen 55\" 4K Smart TV".to_string(),
+            price: 649.99,
+            description: "55-inch 4K HDR smart TV with built-in streaming apps and voice remote. Ready for movies, sports and games.".to_string(),
+            image: "/images/tv.png".to_string()
         },
         Product {
             id: 4,
-            name: "Ocean Explorer's Puzzle Ball".to_string(),
-            price: 11.99,
-            description: "Challenge your pet's problem-solving skills with the Ocean Explorer's Puzzle Ball. This interactive toy features hidden compartments and treats, providing mental stimulation and entertainment.".to_string(),
-            image: "/ocean.jpg".to_string()
+            name: "QuietWave Noise-Cancelling Headphones".to_string(),
+            price: 349.99,
+            description: "Over-ear wireless headphones with active noise cancelling, 30-hour battery and a built-in mic for calls.".to_string(),
+            image: "/images/headphones.png".to_string()
         },
         Product {
             id: 5,
-            name: "Pirate Parrot Teaser Wand".to_string(),
-            price: 8.99,
-            description: "Engage your cat in a playful pursuit with the Pirate Parrot Teaser Wand. The colorful feathers and jingling bells mimic the mischievous charm of a pirate's parrot.".to_string(),
-            image: "/pirate.jpg".to_string()
+            name: "BoomBox Mini Bluetooth Speaker".to_string(),
+            price: 129.99,
+            description: "Portable, water-resistant speaker with deep bass and 12 hours of playtime. Pairs with any phone in seconds.".to_string(),
+            image: "/images/speaker.png".to_string()
         },
         Product {
             id: 6,
-            name: "Seafarer's Tug Rope".to_string(),
-            price: 14.99,
-            description: "Tug-of-war meets nautical adventure with the Seafarer's Tug Rope. Made from marine-grade rope, it's perfect for interactive play and promoting dental health in dogs.".to_string(),
-            image: "/tug.jpg".to_string()
+            name: "Pulse X 128 GB Smartphone".to_string(),
+            price: 899.99,
+            description: "6.1-inch smartphone with a dual camera, 128 GB storage and fast charging. Unlocked for all Canadian carriers.".to_string(),
+            image: "/images/phone.png".to_string()
         },
         Product {
             id: 7,
-            name: "Seashell Snuggle Bed".to_string(),
-            price: 19.99,
-            description: "Give your furry friend a cozy spot to curl up with the Seashell Snuggle Bed. Shaped like a seashell, this plush bed provides comfort and relaxation for cats and small dogs.".to_string(),
-            image: "/bed.jpg".to_string()
+            name: "SlateTab 11\" Tablet".to_string(),
+            price: 449.99,
+            description: "11-inch tablet for reading, drawing and video calls, with 128 GB storage and up to 10 hours of battery life.".to_string(),
+            image: "/images/tablet.png".to_string()
         },
         Product {
             id: 8,
-            name: "Nautical Knot Ball".to_string(),
-            price: 7.99,
-            description: "Unleash your dog's inner sailor with the Nautical Knot Ball. Made from sturdy ropes, it's perfect for fetching, tugging, and satisfying their chewing needs.".to_string(),
-            image: "/knot.jpg".to_string()
+            name: "FitTrack Smartwatch".to_string(),
+            price: 279.99,
+            description: "Fitness smartwatch with heart-rate tracking, GPS, sleep tracking and notifications from your phone.".to_string(),
+            image: "/images/watch.png".to_string()
         },
         Product {
             id: 9,
-            name: "Contoso Claw's Crabby Cat Toy".to_string(),
-            price: 3.99,
-            description: "Watch your cat go crazy for Contoso Claw's Crabby Cat Toy. This crinkly and catnip-filled toy will awaken their hunting instincts and provide endless entertainment.".to_string(),
-            image: "/crabby.jpg".to_string()
+            name: "SnapPro Mirrorless Camera Kit".to_string(),
+            price: 1199.99,
+            description: "24 MP mirrorless camera with a 15-45 mm lens, 4K video and a flip screen for vlogging.".to_string(),
+            image: "/images/camera.png".to_string()
         },
         Product {
             id: 10,
-            name: "Ahoy Doggy Life Jacket".to_string(),
-            price: 5.99,
-            description: "Ensure your furry friend stays safe during water adventures with the Ahoy Doggy Life Jacket. Designed for dogs, this flotation device offers buoyancy and visibility in style.".to_string(),
-            image: "/lifejacket.jpg".to_string()
+            name: "MeshLink Wi-Fi 6 Router".to_string(),
+            price: 189.99,
+            description: "Dual-band Wi-Fi 6 router that covers a whole home, with an easy app setup and parental controls.".to_string(),
+            image: "/images/router.png".to_string()
         }
     ]
 }
